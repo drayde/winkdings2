@@ -244,6 +244,10 @@
         {
           "diameter": 0.0,
           "drill": 0.0
+        },
+        {
+          "diameter": 0.7,
+          "drill": 0.3
         }
       ],
       "zones_allow_external_fillets": false
@@ -255,7 +259,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "2"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -676,7 +680,7 @@
         "uuid": "8fef872b-4e20-4f9d-b65f-b29adbde550b"
       }
     ],
-    "used_designators": "#PWR1-11,R9",
+    "used_designators": "#PWR12,D9",
     "variants": []
   },
   "sheets": [
